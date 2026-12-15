@@ -1,0 +1,113 @@
+/* Nocatee body design adapted from the live Yulee HydroSeal layout. */
+body.nocatee-top{--nc-navy:#0b2d4a;--nc-blue:#0f6ea8;--nc-aqua:#39bfea;--nc-line:#dce5ea;--nc-soft:#f1f5f7;--nc-muted:#536475}
+body.nocatee-top .section{width:min(1180px,calc(100% - 40px));max-width:1180px;margin:0 auto;padding:58px 0;min-width:0}
+body.nocatee-top .section h2,body.nocatee-top .nc-policy-card h2,body.nocatee-top .nc-customer-proof h2{font-family:"Arial Black",Arial,sans-serif;font-size:clamp(27px,3.4vw,44px);line-height:1.12;letter-spacing:-1px;color:var(--nc-navy);margin:0 0 16px}
+body.nocatee-top .section h3,body.nocatee-top .nc-policy-card h3{color:var(--nc-navy);line-height:1.25}
+body.nocatee-top .section .eyebrow,body.nocatee-top .nc-customer-kicker{font-size:12px;text-transform:uppercase;letter-spacing:1.4px;font-weight:900;color:var(--nc-blue);margin:0 0 9px}
+body.nocatee-top .section p,body.nocatee-top .section li{line-height:1.65}
+body.nocatee-top .nc-intro-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:38px;align-items:center}
+body.nocatee-top .nc-intro-grid>*{min-width:0}
+body.nocatee-top .nc-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:26px;box-shadow:0 17px 44px rgba(11,45,74,.13)}
+body.nocatee-top .nc-home-intro .nc-photo{aspect-ratio:1/1}
+body.nocatee-top #services.nc-service-photos{max-width:none;width:100%;padding:60px max(20px,calc((100vw - 1180px)/2));background:var(--nc-soft)}
+body.nocatee-top .nc-photo-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+body.nocatee-top .nc-photo-cards article{min-width:0;background:#fff;border:1px solid var(--nc-line);border-radius:24px;overflow:hidden;box-shadow:0 10px 28px rgba(11,45,74,.07)}
+body.nocatee-top .nc-photo-cards article img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+body.nocatee-top .nc-card-copy{padding:21px}
+body.nocatee-top .nc-card-copy h3{font-family:"Arial Black",Arial,sans-serif;font-size:clamp(18px,2vw,23px);margin:0 0 8px}
+body.nocatee-top .nc-card-copy p{color:var(--nc-muted);font-size:15px;margin:0 0 12px}
+body.nocatee-top .nc-card-copy a{color:var(--nc-blue);font-weight:800}
+body.nocatee-top .nc-local-process{width:100%;max-width:none;padding:64px max(20px,calc((100vw - 1180px)/2));background:var(--nc-navy);border-radius:0;color:#eaf7fc;gap:32px;display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);align-items:start}
+body.nocatee-top .nc-local-process h2,body.nocatee-top .nc-local-process h3{color:#fff}
+body.nocatee-top .nc-local-process .eyebrow{color:#aee9fb}
+body.nocatee-top .nc-local-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+body.nocatee-top .nc-local-card{padding:17px;border:1px solid rgba(255,255,255,.18);border-radius:16px;background:rgba(255,255,255,.07);min-width:0}
+body.nocatee-top .nc-local-card p{font-size:14px;margin:0;line-height:1.55;color:#eaf7fc}
+body.nocatee-top .nc-local-card strong{display:block;color:white;margin:0 0 6px}
+body.nocatee-top .nc-local-process .steps{display:grid;gap:10px;padding:0;list-style:none;counter-reset:process;margin-top:18px}
+body.nocatee-top .nc-local-process .steps li{counter-increment:process;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:15px;padding:13px 14px 13px 47px;position:relative;color:#eaf7fc}
+body.nocatee-top .nc-local-process .steps li::before{content:counter(process,decimal-leading-zero);position:absolute;left:14px;top:13px;color:#aee9fb;font-weight:900}
+body.nocatee-top .nc-local-process a{color:#aee9fb;text-decoration:underline}
+body.nocatee-top .nc-pricing-section{padding:54px 0}
+body.nocatee-top .nc-price-grid,body.nocatee-top .pricing-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+body.nocatee-top .nc-price-grid>*{min-width:0}
+body.nocatee-top .nc-price-panel,body.nocatee-top .pricing-rates{border:1px solid var(--nc-line);border-radius:24px;background:#f4f8fa;padding:24px;min-width:0}
+body.nocatee-top .nc-price-panel h3{font-size:22px;margin:0 0 12px}
+body.nocatee-top .pricing-calculator{min-width:0}
+body.nocatee-top .nc-price-panel table,body.nocatee-top .price-table,body.nocatee-top .driveway-guide__table-wrap table{width:100%;border-collapse:collapse;min-width:0!important;background:white;border-radius:14px;overflow:hidden}
+body.nocatee-top .nc-price-panel th,body.nocatee-top .price-table th,body.nocatee-top .driveway-guide__table-wrap th{background:#0b3658;color:#fff;padding:12px;text-align:left}
+body.nocatee-top .nc-price-panel td,body.nocatee-top .price-table td,body.nocatee-top .driveway-guide__table-wrap td{border-bottom:1px solid var(--nc-line);padding:11px;overflow-wrap:anywhere}
+body.nocatee-top .nc-price-panel td:last-child,body.nocatee-top .price-table td:last-child,body.nocatee-top .driveway-guide__table-wrap td:last-child{font-weight:800;color:#0b2d4a}
+body.nocatee-top .nc-price-panel .button,body.nocatee-top .nc-quote-box .button{display:inline-flex;justify-content:center;padding:13px 18px;border-radius:28px;background:#0f6ea8;color:#fff;font-weight:800;text-decoration:none}
+body.nocatee-top .nc-quote-box{background:#edf7fb;border:1px solid #cce4ee;border-radius:22px;padding:26px;min-width:0}
+body.nocatee-top .nc-quote-box h3{margin-top:0;font-family:"Arial Black",Arial,sans-serif;font-size:24px}
+body.nocatee-top .nc-quote-box p{color:var(--nc-muted)}
+body.nocatee-top .nc-condition{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:28px;align-items:stretch}
+body.nocatee-top .nc-condition>*{min-width:0}
+body.nocatee-top .nc-condition .nc-photo{height:100%;aspect-ratio:auto;min-height:400px;max-height:700px}
+body.nocatee-top .nc-condition .nc-condition-stack{display:grid;gap:12px;margin:20px 0 0}
+body.nocatee-top .nc-condition-card{display:flex;gap:14px;align-items:flex-start;background:#f5f9fb;border:1px solid var(--nc-line);border-radius:18px;padding:18px}
+body.nocatee-top .nc-condition-card .nc-number{flex:0 0 40px;height:40px;display:grid;place-items:center;border-radius:12px;background:#0f6ea8;color:#fff;font-weight:900}
+body.nocatee-top .nc-condition-card h3{font-family:"Arial Black",Arial,sans-serif;font-size:19px;margin:0 0 7px}
+body.nocatee-top .nc-condition-card p{font-size:14px;color:var(--nc-muted);margin:0}
+body.nocatee-top .nc-condition-card>div{min-width:0}
+body.nocatee-top .nc-service-article{width:min(1180px,calc(100% - 40px));max-width:1180px;margin:0 auto;padding:18px 0 34px;min-width:0}
+body.nocatee-top .nc-service-article .article-block,body.nocatee-top .nc-service-article .driveway-guide__section,body.nocatee-top .nc-service-article .driveway-guide__pair{margin:28px 0;padding:24px;border:1px solid var(--nc-line);background:#fff;border-radius:22px;min-width:0}
+body.nocatee-top .nc-service-article .article-grid,body.nocatee-top .nc-service-article .driveway-guide__pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+body.nocatee-top .nc-service-article .article-grid>*{min-width:0}
+body.nocatee-top .nc-service-article .article-grid>div{background:#f4f8fa;border:1px solid var(--nc-line);border-radius:18px;padding:22px}
+body.nocatee-top .nc-service-article .driveway-guide__conditions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+body.nocatee-top .nc-service-article .driveway-guide__condition,body.nocatee-top .nc-service-article .driveway-guide__feature{padding:20px;border:1px solid var(--nc-line);border-radius:18px;background:#f4f8fa}
+body.nocatee-top .nc-service-article h2{font-family:"Arial Black",Arial,sans-serif;font-size:clamp(25px,3vw,38px);line-height:1.15;color:var(--nc-navy);margin:0 0 12px}
+body.nocatee-top .nc-service-article h3{font-size:20px;line-height:1.25;color:var(--nc-navy)}
+body.nocatee-top .nc-service-article p{line-height:1.65}
+body.nocatee-top .nc-service-article a{color:var(--nc-blue);font-weight:750;text-decoration:underline}
+body.nocatee-top .nc-service-article .driveway-guide__process{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style-position:inside;padding:0}
+body.nocatee-top .nc-service-article .driveway-guide__process li{padding:18px;border:1px solid var(--nc-line);border-radius:16px;background:#edf7fb;color:#0b2d4a}
+body.nocatee-top .nc-service-article .area-grid,body.nocatee-top .hood-grid{display:flex;flex-wrap:wrap;gap:9px}
+body.nocatee-top .nc-service-article .area-grid span,body.nocatee-top .hood-grid span{padding:10px 14px;border-radius:24px;background:#f5f9fb;border:1px solid var(--nc-line);color:#0b2d4a;font-weight:750}
+body.nocatee-top .nc-community-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 0}
+body.nocatee-top .nc-community-card{background:#fff;border:1px solid var(--nc-line);border-radius:18px;padding:20px;min-width:0;box-shadow:0 8px 24px rgba(11,45,74,.05)}
+body.nocatee-top .nc-community-card h3{font-size:19px;margin:0}
+body.nocatee-top .nc-community-card p{font-size:13px;margin:6px 0 0;color:var(--nc-muted)}
+body.nocatee-top .nc-customer-proof{width:min(1180px,calc(100% - 40px));margin:30px auto;padding:34px;border:1px solid var(--nc-line);background:#f2f7fa;border-radius:24px}
+body.nocatee-top .nc-customer-review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+body.nocatee-top .nc-customer-review{background:white;border:1px solid var(--nc-line);border-radius:18px;padding:22px;min-width:0}
+body.nocatee-top .nc-customer-stars{color:#e9aa00;letter-spacing:2px;font-size:20px;font-weight:800}
+body.nocatee-top .nc-customer-review p{line-height:1.6;color:#253b50}
+body.nocatee-top .nc-customer-review strong{display:flex;align-items:center;gap:8px;color:#0b2d4a;font-size:13px}
+body.nocatee-top .nc-customer-review strong svg{width:20px;height:20px;flex:0 0 20px}
+body.nocatee-top .nc-review-source{margin:18px 0 0;color:var(--nc-muted);font-size:13px}
+body.nocatee-top .nc-review-source a{color:var(--nc-blue);font-weight:750;text-decoration:underline}
+body.nocatee-top .nc-faq{padding-top:42px}
+body.nocatee-top .nc-faq details{display:block;margin:10px 0;padding:16px 20px;border:1px solid var(--nc-line);border-radius:14px;background:#fff}
+body.nocatee-top .nc-faq summary{cursor:pointer;font-weight:850;color:var(--nc-navy)}
+body.nocatee-top .nc-faq details[open]{border-color:#39bfea;background:#f6fbfd}
+body.nocatee-top .nc-faq details p{margin:12px 0 0;color:#536475}
+body.nocatee-top .nc-faq .faq-list,body.nocatee-top .nc-faq .driveway-guide__faqs{display:block}
+body.nocatee-top .nc-certifications{width:min(1180px,calc(100% - 40px));margin:18px auto 35px;padding:22px;background:#fff;border:1px solid var(--nc-line);border-radius:22px}
+body.nocatee-top .nc-certifications .cert-stack{display:flex;flex-wrap:wrap;justify-content:center;gap:24px;align-items:center}
+body.nocatee-top .nc-certifications img{width:auto;max-width:min(225px,100%);max-height:112px;object-fit:contain}
+body.nocatee-top .nc-policy-document{width:min(1180px,calc(100% - 40px));max-width:1180px;margin:24px auto 50px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+body.nocatee-top .nc-policy-document>header,body.nocatee-top .nc-policy-document>.policy-contact{grid-column:1/-1;background:#eef6fa;border:1px solid var(--nc-line);border-radius:20px;padding:23px}
+body.nocatee-top .nc-policy-document .policy-section{margin:0!important;padding:24px!important;border:1px solid var(--nc-line);border-radius:20px;background:#fff;min-width:0}
+body.nocatee-top .nc-policy-document .policy-section h2{font-size:23px!important;line-height:1.2!important;font-weight:850;color:var(--nc-navy)}
+body.nocatee-top .nc-policy-document p,body.nocatee-top .nc-policy-document li{font-size:15px!important;line-height:1.62!important}
+body.nocatee-top .nc-policy-document .policy-section.nc-covered{border-top:5px solid #0f6ea8}
+body.nocatee-top .nc-policy-document .policy-section.nc-excluded{border-top:5px solid #b96b35}
+body.nocatee-top .nc-policy-document .policy-section.nc-claim{grid-column:1/-1;background:#edf7fb}
+body.nocatee-top .nc-footer{background:#0b3658;color:white;text-align:center;padding:27px 18px 95px;border:0}
+body.nocatee-top .nc-footer nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;font-size:14px;margin:0 auto 8px;max-width:1180px}
+body.nocatee-top .nc-footer nav a,body.nocatee-top .nc-footer p,body.nocatee-top .nc-footer a{color:white;font-weight:700}
+body.nocatee-top .nc-footer nav a::before{content:none!important}
+body.nocatee-top .nc-footer nav a:hover,body.nocatee-top .nc-footer a:focus-visible{text-decoration:underline}
+body.nocatee-top .nc-footer p{font-size:13px;margin:8px 0 0;font-weight:500}
+body.nocatee-top .nc-footer .nc-footer-resources{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-size:12px;margin-top:10px}
+body.nocatee-top .nc-related{padding-top:35px;padding-bottom:28px}
+body.nocatee-top .nc-related .nc-photo-cards article img{aspect-ratio:16/9}
+body.nocatee-top .nc-related .nc-card-copy{padding:17px}
+body.nocatee-top .nc-related .nc-card-copy h3{font-size:19px}
+body.nocatee-top .nc-pricing-section .price-table-wrap,body.nocatee-top .nc-service-article .price-table-wrap,body.nocatee-top .nc-service-article .driveway-guide__table-wrap{overflow-x:auto;max-width:100%}
+body.nocatee-top .nc-service-article,.nc-condition,.nc-price-grid,.nc-community-grid,.nc-policy-document{overflow-wrap:anywhere}
+@media(max-width:900px){body.nocatee-top .nc-intro-grid,body.nocatee-top .nc-condition,body.nocatee-top .nc-local-process,body.nocatee-top .nc-price-grid,body.nocatee-top .pricing-grid{grid-template-columns:minmax(0,1fr)}body.nocatee-top .nc-condition .nc-photo{min-height:0;height:auto;max-height:480px;aspect-ratio:4/3}body.nocatee-top .nc-photo-cards,body.nocatee-top .nc-community-grid,body.nocatee-top .nc-customer-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){body.nocatee-top .section,body.nocatee-top .nc-service-article{width:calc(100% - 24px);padding:35px 0}body.nocatee-top #services.nc-service-photos,body.nocatee-top .nc-local-process{padding:36px 12px;width:100%}body.nocatee-top .nc-photo-cards,body.nocatee-top .nc-community-grid,body.nocatee-top .nc-customer-review-grid,body.nocatee-top .nc-local-cards,body.nocatee-top .nc-policy-document,body.nocatee-top .nc-service-article .article-grid,body.nocatee-top .nc-service-article .driveway-guide__conditions,body.nocatee-top .nc-service-article .driveway-guide__pair,body.nocatee-top .nc-service-article .driveway-guide__process{grid-template-columns:minmax(0,1fr)}body.nocatee-top .nc-customer-proof{width:calc(100% - 24px);padding:20px}body.nocatee-top .nc-price-panel,body.nocatee-top .nc-quote-box,body.nocatee-top .nc-service-article .article-block,body.nocatee-top .nc-service-article .driveway-guide__section{padding:17px}body.nocatee-top .nc-policy-document{width:calc(100% - 24px)}body.nocatee-top .nc-certifications .cert-stack{gap:14px}body.nocatee-top .nc-certifications img{max-height:85px;max-width:145px}body.nocatee-top .nc-price-panel td,body.nocatee-top .price-table td,body.nocatee-top .driveway-guide__table-wrap td{padding:8px;font-size:13px}body.nocatee-top .nc-footer{padding-bottom:100px}}
