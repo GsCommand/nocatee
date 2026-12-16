@@ -173,3 +173,43 @@ body.nocatee-top .nc-community-bottom p{font-size:13px;color:#536475;margin:0 0 
 body.nocatee-top .nc-community-bottom a{font-weight:800;color:#0f6ea8;font-size:14px}
 @media(max-width:900px){body.nocatee-top .nc-community-directory .nc-community-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){body.nocatee-top .nc-community-directory .nc-community-grid{grid-template-columns:minmax(0,1fr);gap:13px}}
+
+/* Editorial homeowner conditions and eight-step method — homepage only. */
+body.nocatee-top .section.nc-conditions-premium{padding:70px 0 42px}
+body.nocatee-top .nc-conditions-head,body.nocatee-top .nc-process-header{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:end;margin-bottom:30px}
+body.nocatee-top .nc-conditions-head h2,body.nocatee-top .nc-process-header h2{font-size:clamp(34px,4.4vw,57px);line-height:1.02;letter-spacing:-1.7px;margin:12px 0 0}
+body.nocatee-top .nc-conditions-head h2 span{color:#0f6ea8}
+body.nocatee-top .nc-conditions-intro p{font-size:16px;line-height:1.65;color:#536475;margin:0 0 12px;max-width:450px}
+body.nocatee-top .nc-conditions-intro p:last-child{margin-bottom:0;font-weight:700;color:#0b2d4a}
+body.nocatee-top .nc-condition-premium-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+body.nocatee-top .nc-condition-premium-card{display:flex;flex-direction:column;min-width:0;padding:24px;border:1px solid #dce5ea;border-radius:21px;background:#fff;box-shadow:0 8px 25px rgba(11,45,74,.045)}
+body.nocatee-top .nc-condition-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}
+body.nocatee-top .nc-condition-icon{width:52px;height:52px;display:grid;place-items:center;background:#eaf5fa;border-radius:15px;color:#0f6ea8}
+body.nocatee-top .nc-condition-index{font-size:12px;font-weight:800;letter-spacing:1px;color:#657b8d;font-variant-numeric:tabular-nums}
+body.nocatee-top .nc-condition-premium-card h3{font-size:21px;line-height:1.23;font-weight:850;letter-spacing:-.35px;margin:0 0 9px}
+body.nocatee-top .nc-condition-premium-card p{font-size:14px;line-height:1.65;color:#536475;margin:0 0 20px}
+body.nocatee-top .nc-condition-premium-card a{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:13px;border-top:1px solid #e5edf2;color:#0f6ea8;font-size:13px;font-weight:800;text-decoration:none}
+body.nocatee-top .nc-condition-premium-card a:hover{text-decoration:underline}
+body.nocatee-top .nc-condition-premium-card a span{font-size:19px;line-height:1}
+body.nocatee-top .section.nc-process-premium{width:min(1280px,calc(100% - 32px));max-width:1280px;padding:0;margin:12px auto 45px;border-radius:30px;background:linear-gradient(135deg,#0b2d4a 0%,#0e4264 100%);color:#fff;overflow:hidden}
+body.nocatee-top .nc-process-shell{padding:42px clamp(22px,4.4vw,55px)}
+body.nocatee-top .nc-process-header{margin-bottom:30px;align-items:end}
+body.nocatee-top .nc-process-header .eyebrow{color:#aee9fb}
+body.nocatee-top .nc-process-header h2{color:#fff}
+body.nocatee-top .nc-process-header h2 span{color:#8bdbf3}
+body.nocatee-top .nc-process-header>div:last-child p{color:#dbeaf4;margin:0 0 10px;font-size:15px;line-height:1.6;max-width:440px}
+body.nocatee-top .nc-process-header>div:last-child p:first-child{color:#fff;font-weight:800;font-size:19px}
+body.nocatee-top .nc-process-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid rgba(255,255,255,.18);border-radius:20px;background:rgba(255,255,255,.035);overflow:hidden}
+body.nocatee-top .nc-process-grid li{min-width:0;padding:23px 20px;border-right:1px solid rgba(255,255,255,.15);border-bottom:1px solid rgba(255,255,255,.15)}
+body.nocatee-top .nc-process-grid li:nth-child(4n){border-right:0}
+body.nocatee-top .nc-process-grid li:nth-child(n+5){border-bottom:0}
+body.nocatee-top .nc-process-number{color:#8bdbf3;font-size:34px;font-weight:850;line-height:1;font-variant-numeric:tabular-nums;margin:0 0 16px;letter-spacing:-1px}
+body.nocatee-top .nc-process-grid h3{font-size:19px;color:white;margin:0 0 7px;font-weight:800}
+body.nocatee-top .nc-process-grid p{font-size:13px;line-height:1.55;color:#dbeaf4;margin:0}
+body.nocatee-top .nc-process-note{margin-top:22px;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.18);display:grid;grid-template-columns:46px minmax(0,1fr) auto;align-items:center;gap:15px}
+body.nocatee-top .nc-process-note-icon{width:46px;height:46px;border-radius:13px;background:rgba(139,219,243,.13);color:#8bdbf3;display:grid;place-items:center}
+body.nocatee-top .nc-process-note strong{color:white;font-size:15px}
+body.nocatee-top .nc-process-note p{font-size:13px;color:#dbeaf4;line-height:1.55;margin:4px 0 0}
+body.nocatee-top .nc-process-note a{font-size:13px;font-weight:800;color:#aee9fb;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){body.nocatee-top .nc-conditions-head,body.nocatee-top .nc-process-header{grid-template-columns:1fr;gap:16px;align-items:start}body.nocatee-top .nc-condition-premium-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.nocatee-top .nc-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.nocatee-top .nc-process-grid li:nth-child(2n){border-right:0}body.nocatee-top .nc-process-grid li:nth-child(n+5){border-bottom:1px solid rgba(255,255,255,.15)}body.nocatee-top .nc-process-grid li:nth-child(n+7){border-bottom:0}body.nocatee-top .nc-process-note{grid-template-columns:46px minmax(0,1fr)}body.nocatee-top .nc-process-note a{grid-column:2}}
+@media(max-width:640px){body.nocatee-top .section.nc-conditions-premium{padding:38px 0 22px}body.nocatee-top .nc-conditions-head h2,body.nocatee-top .nc-process-header h2{font-size:clamp(30px,8vw,42px);letter-spacing:-1px}body.nocatee-top .nc-condition-premium-grid{grid-template-columns:1fr;gap:10px}body.nocatee-top .nc-condition-premium-card{padding:18px}body.nocatee-top .nc-condition-top{margin-bottom:12px}body.nocatee-top .section.nc-process-premium{width:calc(100% - 24px);border-radius:22px;margin:12px auto 25px}body.nocatee-top .nc-process-shell{padding:24px 17px}body.nocatee-top .nc-process-grid li{padding:16px 12px}body.nocatee-top .nc-process-grid h3{font-size:16px}body.nocatee-top .nc-process-number{font-size:28px;margin-bottom:12px}body.nocatee-top .nc-process-grid p{font-size:12px}}
