@@ -64,6 +64,24 @@ fs.writeFileSync(path.join(dir,'about.html'),aboutHtml);
 const pages=['/','/about','/nocatee-driveway-paver-sealing','/nocatee-pool-deck-paver-sealing','/nocatee-travertine-sealing','/paver-sealing-cost-calculator','/warranty','/privacy-policy',hub,...guides.map(route)];
 const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+pages.map(u=>'  <url><loc>'+origin+u+'</loc>'+(u.startsWith(hub)?'<lastmod>'+date+'</lastmod>':'')+'</url>').join('\n')+'\n</urlset>\n';fs.writeFileSync(path.join(dir,'sitemap.xml'),xml);
 for(const u of pages){const f=path.join(dir,u==='/'?'index.html':u.slice(1)+'.html'),h=fs.readFileSync(f,'utf8');if((h.match(/<h1\b/gi)||[]).length!==1||!h.includes('href="'+origin+u+'"')||!h.includes('href="/learning-center"')||h.includes('>Service Areas</button>')||!h.includes('href="/about"')||h.includes('href="https://hydrosealpavers.com/about"'))throw Error('Verification failed: '+u);for(const m of h.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi))JSON.parse(m[1]);if(u.startsWith(hub)){for(const m of h.matchAll(/(?:href|src)="(\/[^"#?]+)"/g)){let p=m[1];if(!fs.existsSync(path.join(dir,p.slice(1)))&&!fs.existsSync(path.join(dir,p.slice(1)+'.html')))throw Error(u+' broken local link '+p);}}}
+// Production SEO regression checks: keep the canonical inventory and retired route consistent.
+const retired='/nocatee-paver-joint-sand';
+if(pages.length!==21||new Set(pages).size!==pages.length)throw Error('Unexpected canonical inventory');
+if(fs.existsSync(path.join(dir,retired.slice(1)+'.html'))||xml.includes(retired))throw Error('Retired service route must not be published');
+for(const u of pages){
+ const f=path.join(dir,u==='/'?'index.html':u.slice(1)+'.html'),h=fs.readFileSync(f,'utf8');
+ const canon=[...h.matchAll(/<link\\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["'][^>]*>/gi)];
+ if(canon.length!==1||canon[0][1]!==origin+u)throw Error(u+' invalid canonical');
+ if(h.includes(retired))throw Error(u+' retired service reference');
+ if(!/<link\\b[^>]*rel=["']icon["'][^>]*>/i.test(h))throw Error(u+' missing favicon declaration');
+ if((u==='/')!==h.includes('href="/sitemap.xml"'))throw Error(u+' sitemap footer placement mismatch');
+ if(/<meta\\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(h))throw Error(u+' unexpected noindex');
+}
+for(const asset of ['favicon.ico','android-chrome-192x192.png','robots.txt','sitemap.xml','travertine-moisture-illustration.svg','travertine-filled-illustration.svg','travertine-open-illustration.svg']){
+ if(!fs.existsSync(path.join(dir,asset)))throw Error('Missing production asset: '+asset);
+}
+if(!fs.readFileSync(path.join(dir,'robots.txt'),'utf8').includes('Sitemap: '+origin+'/sitemap.xml'))throw Error('Robots sitemap reference missing');
+console.log('SEO regression checks passed: 21 canonical pages, retired route absent, favicon assets present, homepage-only sitemap link.');
 const directoryHome=fs.readFileSync(path.join(dir,'index.html'),'utf8');const directory=directoryHome.match(/<section id="areas" class="section nc-community-directory"[\s\S]*?<\/section>/)?.[0];if(!directory||(directory.match(/class="nc-community-card"/g)||[]).length!==6)throw Error('Community directory count mismatch');const communityImageUrls=[...directory.matchAll(/class="nc-community-photo" src="([^"]+)"/g)].map(m=>m[1]);const communityServiceUrls=[...directory.matchAll(/class="nc-community-service" href="([^"]+)"/g)].map(m=>m[1]);if(communityImageUrls.length!==6||new Set(communityImageUrls).size!==6||communityServiceUrls.length!==6||new Set(communityServiceUrls).size!==6)throw Error('Repeated community photo or service link');for(const m of directory.matchAll(/(?:href|src)="(\/[^"#?]+)"/g)){const p=m[1].slice(1);if(!fs.existsSync(path.join(dir,p))&&!fs.existsSync(path.join(dir,p+'.html')))throw Error('Broken community directory link '+p);}console.log('Verified six linked community cards, local guide destinations and images.');
 const allGuideImages=guides.map(g=>photos[g.photo][0]);if(new Set(allGuideImages).size!==guides.length||allGuideImages.includes(photos.home[0]))throw Error('Repeated Learning Center photo');for(const u of [hub,...guides.map(route)]){const html=fs.readFileSync(path.join(dir,u.slice(1)+'.html'),'utf8');const images=[...html.matchAll(/<img class="lc-(?:hero-photo|card-photo)" src="([^"]+)"/g)].map(m=>m[1]);if(new Set(images).size!==images.length)throw Error(u+' repeated visible article image');}console.log('Verified 12 distinct guide photos, unique hub hero, and no repeated article/related-card photos within Learning Center pages.');
 console.log('Nocatee Learning Center verified: '+guides.length+' original guides, '+groups.length+' topic groups, '+guides.length+' downloadable checklists, '+pages.length+' canonical pages, four commercial page guide sections. Service Areas removed from all navigation. Calculator unchanged.');
