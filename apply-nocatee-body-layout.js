@@ -59,7 +59,7 @@ function arrangeHome(h){
  h=h.replace('</head>','<script type="application/ld+json">'+JSON.stringify(placeGraph).replace(/</g,'\\u003c')+'</script></head>');
  // Move the project gallery immediately after the introductory photo section, as on Yulee.
  const gal=find(h,/<section class="section gallery-embed" aria-label="Recent paver sealing projects in Nocatee">/);h=h.replace(gal,'');const ni=find(h,/<section class="section nc-home-intro">/);h=h.replace(ni,ni+gal);
- const fq='<section class="section nc-faq faq-section"';h=h.replace(fq,review+fq);return h;
+ const areaMarker='<section id="areas" class="section nc-community-directory"';if(!h.includes(areaMarker))throw Error('Community directory missing');h=h.replace(areaMarker,review+areaMarker);return h;
 }
 function arrangeService(h,name){
  h=moveGallery(h);h=insertAfterTop(h,condition(conditions[name])+review);
