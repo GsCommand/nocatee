@@ -101,7 +101,7 @@ for(const name of pages){
  }
  h=wrapCert(h);
  const foot=find(h,/<footer class="site-footer">/);h=h.replace(foot,footer(name==='index.html'));
- h=h.replace('</head>','<link rel="stylesheet" href="/nocatee-body-layout.css?v=2"></head>');
+ h=h.replace('</head>','<link rel="stylesheet" href="/nocatee-body-layout.css?v=3"></head>');
  if(schema.some(s=>!h.includes(s))||faqOriginal.some(s=>!h.includes(s))||tables.some(s=>!h.includes(s))||calc.some(s=>!h.includes(s)))throw Error(name+': content, pricing, FAQ, schema or calculator preservation failed');
  if((h.match(/<h1\b/gi)||[]).length!==1||(h.match(/class="ys-feature"/g)||[]).length!==4||(h.match(/class="site-footer nc-footer"/g)||[]).length!==1)throw Error(name+': layout verification failed');
  if((h.match(/<details\b/g)||[]).length!==faqOriginal.length)throw Error(name+': FAQ count mismatch');
