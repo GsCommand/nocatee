@@ -45,6 +45,8 @@ for(const [name,cfg] of Object.entries(configs)){
   const p=h.match(/<p class="policy-intro">([\s\S]*?)<\/p>/)?.[1];if(!p)throw Error(name+': policy introduction missing');h=h.replace(h1,'').replace('<article class="policy-document">','<article class="policy-document" id="policy-details">').replace('<main class="policy-main">','<main class="policy-main">'+hero(cfg,h1,p,null)+crumb);
  }
  h=h.replace(/<link\b(?=[^>]*\brel="preload")(?=[^>]*\bas="image")[^>]*>/gi,'');
+ h=h.replace(/<link\b(?=[^>]*\brel=["'](?:shortcut )?icon["'])[^>]*>/gi,'');
+ h=h.replace('</head>','<link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png"></head>');
  h=h.replace('</head>',style+'<link rel="preload" as="image" href="'+cfg.photo+'" fetchpriority="high"></head>');
  if(snapshot.some(x=>!h.includes(x))||calc.some(x=>!h.includes(x)))throw Error(name+': schema or calculator changed');
  if((h.match(/<h1\b/gi)||[]).length!==1||(h.match(/class="ys-feature"/g)||[]).length!==4||(h.match(/class="ys-header"/g)||[]).length!==1||!fs.existsSync(path.join(dir,cfg.photo.slice(1))))throw Error(name+': layout verification failed');
