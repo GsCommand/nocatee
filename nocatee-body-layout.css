@@ -79,11 +79,11 @@ body.nocatee-top .nc-customer-review strong{display:flex;align-items:center;gap:
 body.nocatee-top .nc-customer-review strong svg{width:20px;height:20px;flex:0 0 20px}
 body.nocatee-top .nc-review-source{margin:18px 0 0;color:var(--nc-muted);font-size:13px}
 body.nocatee-top .nc-review-source a{color:var(--nc-blue);font-weight:750;text-decoration:underline}
-body.nocatee-top .nc-faq{padding-top:42px}
-body.nocatee-top .nc-faq details{display:block;margin:10px 0;padding:16px 20px;border:1px solid var(--nc-line);border-radius:14px;background:#fff}
-body.nocatee-top .nc-faq summary{cursor:pointer;font-weight:850;color:var(--nc-navy)}
+body.nocatee-top .nc-faq{padding-top:24px;padding-bottom:24px}
+body.nocatee-top .nc-faq details{display:block;margin:5px 0;padding:10px 14px;border:1px solid var(--nc-line);border-radius:10px;background:#fff}
+body.nocatee-top .nc-faq summary{cursor:pointer;font-weight:750;color:var(--nc-navy);line-height:1.35;padding:0;margin:0}
 body.nocatee-top .nc-faq details[open]{border-color:#39bfea;background:#f6fbfd}
-body.nocatee-top .nc-faq details p{margin:12px 0 0;color:#536475}
+body.nocatee-top .nc-faq details p{margin:7px 0 0;color:#536475;line-height:1.5}
 body.nocatee-top .nc-faq .faq-list,body.nocatee-top .nc-faq .driveway-guide__faqs{display:block}
 body.nocatee-top .nc-certifications{width:min(1180px,calc(100% - 40px));margin:18px auto 35px;padding:22px;background:#fff;border:1px solid var(--nc-line);border-radius:22px}
 body.nocatee-top .nc-certifications .cert-stack{display:flex;flex-wrap:wrap;justify-content:center;gap:24px;align-items:center}
@@ -111,3 +111,6 @@ body.nocatee-top .nc-pricing-section .price-table-wrap,body.nocatee-top .nc-serv
 body.nocatee-top .nc-service-article,.nc-condition,.nc-price-grid,.nc-community-grid,.nc-policy-document{overflow-wrap:anywhere}
 @media(max-width:900px){body.nocatee-top .nc-intro-grid,body.nocatee-top .nc-condition,body.nocatee-top .nc-local-process,body.nocatee-top .nc-price-grid,body.nocatee-top .pricing-grid{grid-template-columns:minmax(0,1fr)}body.nocatee-top .nc-condition .nc-photo{min-height:0;height:auto;max-height:480px;aspect-ratio:4/3}body.nocatee-top .nc-photo-cards,body.nocatee-top .nc-community-grid,body.nocatee-top .nc-customer-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){body.nocatee-top .section,body.nocatee-top .nc-service-article{width:calc(100% - 24px);padding:35px 0}body.nocatee-top #services.nc-service-photos,body.nocatee-top .nc-local-process{padding:36px 12px;width:100%}body.nocatee-top .nc-photo-cards,body.nocatee-top .nc-community-grid,body.nocatee-top .nc-customer-review-grid,body.nocatee-top .nc-local-cards,body.nocatee-top .nc-policy-document,body.nocatee-top .nc-service-article .article-grid,body.nocatee-top .nc-service-article .driveway-guide__conditions,body.nocatee-top .nc-service-article .driveway-guide__pair,body.nocatee-top .nc-service-article .driveway-guide__process{grid-template-columns:minmax(0,1fr)}body.nocatee-top .nc-customer-proof{width:calc(100% - 24px);padding:20px}body.nocatee-top .nc-price-panel,body.nocatee-top .nc-quote-box,body.nocatee-top .nc-service-article .article-block,body.nocatee-top .nc-service-article .driveway-guide__section{padding:17px}body.nocatee-top .nc-policy-document{width:calc(100% - 24px)}body.nocatee-top .nc-certifications .cert-stack{gap:14px}body.nocatee-top .nc-certifications img{max-height:85px;max-width:145px}body.nocatee-top .nc-price-panel td,body.nocatee-top .price-table td,body.nocatee-top .driveway-guide__table-wrap td{padding:8px;font-size:13px}body.nocatee-top .nc-footer{padding-bottom:100px}}
+
+/* Compact FAQ spacing, including mobile and the older service-page styles. */
+body.nocatee-top .section.nc-faq{padding-top:24px;padding-bottom:24px}body.nocatee-top .nc-faq .section-heading{margin-bottom:12px}body.nocatee-top .nc-faq h2{margin-bottom:12px}body.nocatee-top .nc-faq .faq-list,body.nocatee-top .nc-faq .driveway-guide__faqs{margin:0;gap:0;padding:0}body.nocatee-top .nc-faq details.faq-item{margin:5px 0;padding:10px 14px}body.nocatee-top .nc-faq details.faq-item summary{padding:0;margin:0;line-height:1.35}body.nocatee-top .nc-faq details.faq-item p{margin:7px 0 0} @media(max-width:640px){body.nocatee-top .section.nc-faq{padding-top:18px;padding-bottom:18px}body.nocatee-top .nc-faq details.faq-item{padding:9px 12px;margin:4px 0}}
