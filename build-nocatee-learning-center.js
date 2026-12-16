@@ -70,12 +70,12 @@ if(pages.length!==21||new Set(pages).size!==pages.length)throw Error('Unexpected
 if(fs.existsSync(path.join(dir,retired.slice(1)+'.html'))||xml.includes(retired))throw Error('Retired service route must not be published');
 for(const u of pages){
  const f=path.join(dir,u==='/'?'index.html':u.slice(1)+'.html'),h=fs.readFileSync(f,'utf8');
- const canon=[...h.matchAll(/<link\\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["'][^>]*>/gi)];
+ const canon=[...h.matchAll(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["'][^>]*>/gi)];
  if(canon.length!==1||canon[0][1]!==origin+u)throw Error(u+' invalid canonical');
  if(h.includes(retired))throw Error(u+' retired service reference');
- if(!/<link\\b[^>]*rel=["']icon["'][^>]*>/i.test(h))throw Error(u+' missing favicon declaration');
+ if(!/<link\b[^>]*rel=["']icon["'][^>]*>/i.test(h))throw Error(u+' missing favicon declaration');
  if((u==='/')!==h.includes('href="/sitemap.xml"'))throw Error(u+' sitemap footer placement mismatch');
- if(/<meta\\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(h))throw Error(u+' unexpected noindex');
+ if(/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(h))throw Error(u+' unexpected noindex');
 }
 for(const asset of ['favicon.ico','android-chrome-192x192.png','robots.txt','sitemap.xml','travertine-moisture-illustration.svg','travertine-filled-illustration.svg','travertine-open-illustration.svg']){
  if(!fs.existsSync(path.join(dir,asset)))throw Error('Missing production asset: '+asset);
