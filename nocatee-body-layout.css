@@ -213,3 +213,39 @@ body.nocatee-top .nc-process-note p{font-size:13px;color:#dbeaf4;line-height:1.5
 body.nocatee-top .nc-process-note a{font-size:13px;font-weight:800;color:#aee9fb;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){body.nocatee-top .nc-conditions-head,body.nocatee-top .nc-process-header{grid-template-columns:1fr;gap:16px;align-items:start}body.nocatee-top .nc-condition-premium-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.nocatee-top .nc-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.nocatee-top .nc-process-grid li:nth-child(2n){border-right:0}body.nocatee-top .nc-process-grid li:nth-child(n+5){border-bottom:1px solid rgba(255,255,255,.15)}body.nocatee-top .nc-process-grid li:nth-child(n+7){border-bottom:0}body.nocatee-top .nc-process-note{grid-template-columns:46px minmax(0,1fr)}body.nocatee-top .nc-process-note a{grid-column:2}}
 @media(max-width:640px){body.nocatee-top .section.nc-conditions-premium{padding:38px 0 22px}body.nocatee-top .nc-conditions-head h2,body.nocatee-top .nc-process-header h2{font-size:clamp(30px,8vw,42px);letter-spacing:-1px}body.nocatee-top .nc-condition-premium-grid{grid-template-columns:1fr;gap:10px}body.nocatee-top .nc-condition-premium-card{padding:18px}body.nocatee-top .nc-condition-top{margin-bottom:12px}body.nocatee-top .section.nc-process-premium{width:calc(100% - 24px);border-radius:22px;margin:12px auto 25px}body.nocatee-top .nc-process-shell{padding:24px 17px}body.nocatee-top .nc-process-grid li{padding:16px 12px}body.nocatee-top .nc-process-grid h3{font-size:16px}body.nocatee-top .nc-process-number{font-size:28px;margin-bottom:12px}body.nocatee-top .nc-process-grid p{font-size:12px}}
+
+/* Why HydroSeal: evidence-led credibility, scoped to the homepage. */
+body.nocatee-top .section.nc-why-premium{padding:48px 0 38px}
+body.nocatee-top .nc-why-header{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:end;margin-bottom:25px}
+body.nocatee-top .nc-why-header h2{font-size:clamp(31px,4vw,49px);line-height:1.08;letter-spacing:-1.4px;margin:9px 0 0}
+body.nocatee-top .nc-why-header h2 span{color:#0f6ea8}
+body.nocatee-top .nc-why-header>p{margin:0;color:#536475;font-size:15px;line-height:1.7}
+body.nocatee-top .nc-why-layout{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);gap:18px;align-items:stretch}
+body.nocatee-top .nc-credential-panel{min-width:0;background:linear-gradient(150deg,#0b2d4a,#10476a);color:#fff;padding:26px;border-radius:24px}
+body.nocatee-top .nc-credential-kicker,body.nocatee-top .nc-commitment-kicker{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;font-weight:850;margin:0 0 10px;color:#aee9fb}
+body.nocatee-top .nc-credential-panel h3{font-size:26px;letter-spacing:-.6px;line-height:1.2;color:#fff;margin:0 0 8px}
+body.nocatee-top .nc-credential-intro{font-size:14px;color:#dbeaf4;margin:0 0 18px;line-height:1.5}
+body.nocatee-top .nc-credential-list{display:grid;gap:0}
+body.nocatee-top .nc-credential-row{display:grid;grid-template-columns:82px minmax(0,1fr);gap:14px;align-items:center;border-top:1px solid rgba(255,255,255,.18);padding:15px 0}
+body.nocatee-top .nc-credential-image{width:82px;height:67px;border-radius:10px;display:grid;place-items:center;background:#fff;padding:7px;overflow:hidden}
+body.nocatee-top .nc-credential-image img{display:block;width:100%;height:100%;object-fit:contain}
+body.nocatee-top .nc-credential-row h4{font-size:15px;color:#fff;margin:0 0 4px;line-height:1.25}
+body.nocatee-top .nc-credential-row p{font-size:12px;line-height:1.5;color:#dbeaf4;margin:0 0 6px}
+body.nocatee-top .nc-credential-row a{color:#aee9fb;font-size:12px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+body.nocatee-top .nc-credential-terms{font-size:11px;color:#c7dbe8;line-height:1.5;margin:7px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.18)}
+body.nocatee-top .nc-commitment-panel{min-width:0;display:flex;flex-direction:column;padding:24px;background:#f1f6f9;border:1px solid #dce5ea;border-radius:24px}
+body.nocatee-top .nc-commitment-kicker{color:#0f6ea8;margin-bottom:15px}
+body.nocatee-top .nc-commitment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;flex:1}
+body.nocatee-top .nc-commitment-card{display:flex;flex-direction:column;min-width:0;padding:17px;background:#fff;border:1px solid #dce5ea;border-radius:16px}
+body.nocatee-top .nc-commitment-icon{width:43px;height:43px;display:grid;place-items:center;background:#eaf5fa;color:#0f6ea8;border-radius:12px;margin-bottom:13px}
+body.nocatee-top .nc-commitment-card h3{font-size:18px;line-height:1.28;letter-spacing:-.2px;font-weight:850;margin:0 0 7px}
+body.nocatee-top .nc-commitment-card p{font-size:13px;line-height:1.6;color:#536475;margin:0 0 13px}
+body.nocatee-top .nc-commitment-card a{margin-top:auto;padding-top:10px;border-top:1px solid #e6eef3;font-size:12px;font-weight:800;color:#0f6ea8;line-height:1.4}
+body.nocatee-top .nc-why-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:15px;padding:20px 23px;border:1px solid #dce5ea;border-radius:18px;background:white}
+body.nocatee-top .nc-why-bottom strong{font-size:19px;color:#0b2d4a;line-height:1.3}
+body.nocatee-top .nc-why-bottom p{margin:4px 0 0;color:#536475;font-size:13px}
+body.nocatee-top .nc-why-bottom>a{flex:0 0 auto;display:inline-block;border-radius:24px;padding:12px 18px;background:#0b3658;color:white;font-weight:800;font-size:13px}
+body.nocatee-top .nc-why-premium a:hover{text-decoration:underline}
+body.nocatee-top .nc-why-premium a:focus-visible{outline:3px solid #39bfea;outline-offset:3px}
+@media(max-width:900px){body.nocatee-top .nc-why-header,body.nocatee-top .nc-why-layout{grid-template-columns:minmax(0,1fr);gap:16px}body.nocatee-top .nc-credential-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}body.nocatee-top .nc-credential-row{grid-template-columns:minmax(0,1fr);align-content:start;align-items:start;gap:10px}body.nocatee-top .nc-credential-image{width:90px;height:72px}}
+@media(max-width:640px){body.nocatee-top .section.nc-why-premium{padding:28px 0}body.nocatee-top .nc-why-header h2{font-size:clamp(28px,7.8vw,38px);letter-spacing:-.9px}body.nocatee-top .nc-credential-panel,body.nocatee-top .nc-commitment-panel{padding:18px;border-radius:20px}body.nocatee-top .nc-credential-list{grid-template-columns:1fr;gap:0}body.nocatee-top .nc-credential-row{grid-template-columns:76px minmax(0,1fr);align-items:center;gap:12px;padding:13px 0}body.nocatee-top .nc-credential-image{width:76px;height:62px}body.nocatee-top .nc-commitment-grid{grid-template-columns:1fr}body.nocatee-top .nc-commitment-card{padding:16px}body.nocatee-top .nc-why-bottom{align-items:flex-start;flex-direction:column;padding:17px}body.nocatee-top .nc-why-bottom>a{width:100%;text-align:center}}
