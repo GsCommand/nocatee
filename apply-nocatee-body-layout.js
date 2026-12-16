@@ -71,7 +71,8 @@ function arrangeService(h,name){
   if(!sec)throw Error(name+': pricing section missing');
   const tag=sec.match(/^<section\b[^>]*>/)[0],inner=sec.slice(tag.length,-10);
   const c='<aside class="nc-quote-box"><p class="eyebrow">Plan your project</p><h3>Get a preliminary project estimate</h3><p>Choose the approximate area, material and current condition in our existing cost calculator. Final pricing is confirmed after reviewing the actual surface.</p><a class="button primary" href="/paver-sealing-cost-calculator">Use the pricing calculator</a><p><a href="'+quote+'">Request a written quote</a></p></aside>';
-  h=h.replace(sec,tag+'<div class="nc-price-grid"><div class="nc-price-panel">'+inner+'</div>'+c+'</div></section>');
+  const poolSlider=name==='nocatee-pool-deck-paver-sealing.html'?'<div aria-label="Pool deck before and after transformation" style="min-width:0;margin-top:18px"><div class="elfsight-app-1ac40f22-7acd-45c3-839e-6716f56e8387" data-elfsight-app-lazy></div></div>':'';
+  h=h.replace(sec,tag+'<div class="nc-price-grid"><div class="nc-price-panel">'+inner+'</div>'+(poolSlider?'<div style="min-width:0">'+c+poolSlider+'</div>':c)+'</div></section>');
  }
  return related(h,name);
 }
