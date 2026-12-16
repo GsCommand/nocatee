@@ -155,3 +155,21 @@ body.nocatee-top .nc-pricing-disclaimer p{font-size:12px;line-height:1.55;margin
 @media(max-width:950px){body.nocatee-top .nc-pricing-section .pricing-grid{grid-template-columns:minmax(0,1fr)}body.nocatee-top .nc-pricing-section .nc-price-heading{align-items:flex-start;flex-direction:column;gap:4px}body.nocatee-top .nc-price-guide-link{padding:4px 0}}
 @media(max-width:640px){body.nocatee-top .section.nc-pricing-section{width:calc(100% - 24px);padding:13px;margin:24px auto;border-radius:21px}body.nocatee-top .nc-pricing-section .pricing-rates,body.nocatee-top .nc-pricing-section .pricing-calculator{padding:13px;border-radius:16px}body.nocatee-top .nc-rate-heading h3,body.nocatee-top .nc-estimate-heading h3{font-size:20px}body.nocatee-top .nc-rate-card{padding:12px 10px}body.nocatee-top .nc-rate-label{font-size:12px}body.nocatee-top .nc-pricing-section .nc-extra-rates td{font-size:12px;padding:9px 7px}body.nocatee-top .nc-pricing-section .nc-extra-rates th{font-size:10px;padding:8px 7px}}
 @media(max-width:340px){body.nocatee-top .nc-rate-cards{grid-template-columns:minmax(0,1fr)}body.nocatee-top .nc-rate-label{min-height:0}body.nocatee-top .nc-pricing-section .nc-extra-rates td:last-child{white-space:normal}}
+
+/* Community directory — linked cards, matching the Yulee reference. */
+body.nocatee-top .nc-community-directory .nc-community-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+body.nocatee-top .nc-community-directory .nc-community-card{padding:0;overflow:hidden;display:flex;flex-direction:column;border-radius:22px}
+body.nocatee-top .nc-community-photo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+body.nocatee-top .nc-community-copy{padding:19px;display:flex;flex-direction:column;flex:1;min-width:0}
+body.nocatee-top .nc-community-copy h3{font-family:"Arial Black",Arial,sans-serif;font-size:21px;line-height:1.2}
+body.nocatee-top .nc-community-copy p{font-size:14px;line-height:1.55;margin:9px 0 12px;color:#536475}
+body.nocatee-top .nc-community-service{font-size:14px;font-weight:850;color:#0f6ea8;line-height:1.45;text-decoration:none;margin-top:auto;padding:5px 0 13px}
+body.nocatee-top .nc-community-sources{border-top:1px solid #dce5ea;padding-top:12px;display:grid;gap:7px}
+body.nocatee-top .nc-community-sources>span{font-size:10px;font-weight:850;text-transform:uppercase;letter-spacing:.8px;color:#536475}
+body.nocatee-top .nc-community-sources a{font-size:12px;font-weight:700;color:#34516a;line-height:1.4}
+body.nocatee-top .nc-community-directory a:hover{text-decoration:underline}
+body.nocatee-top .nc-community-bottom{margin:20px 0 0;padding:19px;border:1px solid #dce5ea;border-radius:18px;background:#f0f5f8}
+body.nocatee-top .nc-community-bottom p{font-size:13px;color:#536475;margin:0 0 8px}
+body.nocatee-top .nc-community-bottom a{font-weight:800;color:#0f6ea8;font-size:14px}
+@media(max-width:900px){body.nocatee-top .nc-community-directory .nc-community-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){body.nocatee-top .nc-community-directory .nc-community-grid{grid-template-columns:minmax(0,1fr);gap:13px}}
