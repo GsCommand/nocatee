@@ -249,3 +249,35 @@ body.nocatee-top .nc-why-premium a:hover{text-decoration:underline}
 body.nocatee-top .nc-why-premium a:focus-visible{outline:3px solid #39bfea;outline-offset:3px}
 @media(max-width:900px){body.nocatee-top .nc-why-header,body.nocatee-top .nc-why-layout{grid-template-columns:minmax(0,1fr);gap:16px}body.nocatee-top .nc-credential-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}body.nocatee-top .nc-credential-row{grid-template-columns:minmax(0,1fr);align-content:start;align-items:start;gap:10px}body.nocatee-top .nc-credential-image{width:90px;height:72px}}
 @media(max-width:640px){body.nocatee-top .section.nc-why-premium{padding:28px 0}body.nocatee-top .nc-why-header h2{font-size:clamp(28px,7.8vw,38px);letter-spacing:-.9px}body.nocatee-top .nc-credential-panel,body.nocatee-top .nc-commitment-panel{padding:18px;border-radius:20px}body.nocatee-top .nc-credential-list{grid-template-columns:1fr;gap:0}body.nocatee-top .nc-credential-row{grid-template-columns:76px minmax(0,1fr);align-items:center;gap:12px;padding:13px 0}body.nocatee-top .nc-credential-image{width:76px;height:62px}body.nocatee-top .nc-commitment-grid{grid-template-columns:1fr}body.nocatee-top .nc-commitment-card{padding:16px}body.nocatee-top .nc-why-bottom{align-items:flex-start;flex-direction:column;padding:17px}body.nocatee-top .nc-why-bottom>a{width:100%;text-align:center}}
+
+/* Pool deck planning and preparation */
+body.nocatee-top .section.nc-pool-planning{padding:42px 0}
+body.nocatee-top .nc-pool-plan-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:26px;align-items:end;margin-bottom:24px}
+body.nocatee-top .nc-pool-plan-head h2{font-size:clamp(30px,3.7vw,47px);line-height:1.08;letter-spacing:-1px;margin:8px 0 0}
+body.nocatee-top .nc-pool-plan-head h2 span{color:#0f6ea8}
+body.nocatee-top .nc-pool-plan-head>p{color:#536475;line-height:1.65;font-size:15px;margin:0}
+body.nocatee-top .nc-pool-plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;align-items:stretch}
+body.nocatee-top .nc-pool-plan-panel{min-width:0;border:1px solid #dce5ea;border-radius:24px;padding:25px;background:#f4f8fa;display:flex;flex-direction:column}
+body.nocatee-top .nc-pool-plan-panel--wet{background:linear-gradient(145deg,#0b2d4a,#125074);color:#fff;border-color:#0b2d4a}
+body.nocatee-top .nc-pool-panel-heading{padding:0 0 20px}
+body.nocatee-top .nc-pool-panel-kicker{font-size:11px;color:#0f6ea8;font-weight:850;text-transform:uppercase;letter-spacing:1.1px;margin:0 0 10px}
+body.nocatee-top .nc-pool-panel-heading h3{font-size:clamp(23px,2.4vw,31px);line-height:1.14;letter-spacing:-.55px;margin:0 0 11px;color:#0b2d4a}
+body.nocatee-top .nc-pool-panel-heading>p:last-child{font-size:14px;line-height:1.55;margin:0;color:#536475}
+body.nocatee-top .nc-pool-plan-panel--wet .nc-pool-panel-kicker{color:#aee9fb}
+body.nocatee-top .nc-pool-plan-panel--wet .nc-pool-panel-heading h3{color:white}
+body.nocatee-top .nc-pool-plan-panel--wet .nc-pool-panel-heading>p:last-child{color:#dbeaf4}
+body.nocatee-top .nc-pool-plan-items{display:flex;flex-direction:column;gap:9px;flex:1}
+body.nocatee-top .nc-pool-plan-item{display:grid;grid-template-columns:45px minmax(0,1fr);align-items:start;gap:13px;flex:1;padding:15px 13px;border:1px solid #dce5ea;background:white;border-radius:14px}
+body.nocatee-top .nc-pool-plan-panel--wet .nc-pool-plan-item{background:rgba(255,255,255,.075);border-color:rgba(255,255,255,.18)}
+body.nocatee-top .nc-pool-plan-icon{display:grid;place-items:center;width:45px;height:45px;background:#eaf5fa;color:#0f6ea8;border-radius:12px}
+body.nocatee-top .nc-pool-plan-panel--wet .nc-pool-plan-icon{background:rgba(139,219,243,.14);color:#aee9fb}
+body.nocatee-top .nc-pool-plan-item h4{font-size:16px;color:#0b2d4a;line-height:1.3;margin:0 0 5px;font-weight:850}
+body.nocatee-top .nc-pool-plan-item p{font-size:13px;line-height:1.55;margin:0;color:#536475}
+body.nocatee-top .nc-pool-plan-panel--wet .nc-pool-plan-item h4{color:#fff}
+body.nocatee-top .nc-pool-plan-panel--wet .nc-pool-plan-item p{color:#dbeaf4}
+body.nocatee-top .nc-pool-plan-note{display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;gap:14px;border:1px solid #cce4ee;background:#eef7fb;border-radius:17px;padding:18px;margin-top:15px;color:#0f6ea8}
+body.nocatee-top .nc-pool-plan-note strong{color:#0b2d4a;font-size:16px}
+body.nocatee-top .nc-pool-plan-note p{color:#536475;margin:5px 0 0;font-size:13px;line-height:1.55}
+body.nocatee-top .nc-pool-plan-note a{font-size:13px;font-weight:850;color:#0f6ea8;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){body.nocatee-top .nc-pool-plan-head,body.nocatee-top .nc-pool-plan-grid{grid-template-columns:minmax(0,1fr);gap:14px}body.nocatee-top .nc-pool-plan-note{grid-template-columns:28px minmax(0,1fr)}body.nocatee-top .nc-pool-plan-note a{grid-column:2}}
+@media(max-width:640px){body.nocatee-top .section.nc-pool-planning{padding:27px 0}body.nocatee-top .nc-pool-plan-panel{padding:18px;border-radius:20px}body.nocatee-top .nc-pool-plan-item{padding:13px 10px;grid-template-columns:38px minmax(0,1fr);gap:10px}body.nocatee-top .nc-pool-plan-icon{width:38px;height:38px}body.nocatee-top .nc-pool-plan-icon svg{width:22px;height:22px}}
