@@ -274,7 +274,7 @@
     "photo": "joints",
     "desc": "Trace sand loss to runoff, low joints, aggressive cleaning or movement before re-sanding.",
     "answer": "Re-sanding restores suitable depleted joints; it does not correct a failed base, edge restraint or concentrated drainage path.",
-    "service": "/nocatee-paver-joint-sand",
+    "service": "/nocatee-driveway-paver-sealing",
     "refs": [
       [
         "CMHA: cleaning, sealing and joint stabilization",
