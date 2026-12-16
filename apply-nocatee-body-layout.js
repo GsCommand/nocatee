@@ -85,6 +85,20 @@ for(const name of pages){
  else if(conditions[name])h=arrangeService(h,name);
  else if(name==='warranty.html'||name==='privacy-policy.html')h=policy(h,name);
  else h=related(h,name);
+ if(h.includes('class="nc-customer-proof"')){
+  const reviewId='elfsight-app-6c4e28f8-e9a0-49a8-b07c-0c224e121a67';
+  // Relocate the existing review app and remove only its old dedicated container.
+  const oldReview=find(h,/<section\b[^>]*class="section gallery-embed"[^>]*aria-label="Recent reviews"[^>]*>/i,false);
+  if(oldReview&&oldReview.includes(reviewId))h=h.replace(oldReview,'');
+  h=h.replace(/<div\b[^>]*class="[^"]*\belfsight-app-6c4e28f8-e9a0-49a8-b07c-0c224e121a67\b[^"]*"[^>]*>\s*<\/div>/gi,'');
+  const proof=find(h,/<section class="nc-customer-proof"[^>]*>/);
+  const widget='<div class="nc-live-reviews" style="margin-top:22px;min-width:0"><div class="'+reviewId+'" data-elfsight-app-lazy></div></div>';
+  h=h.replace(proof,proof.replace(/<\/div><\/section>$/,widget+'</div></section>'));
+  if(!/src="https:\/\/(?:elfsightcdn\.com\/platform\.js|static\.elfsight\.com\/platform\/platform\.js)"/i.test(h))h=h.replace('</body>','<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script></body>');
+  const updated=find(h,/<section class="nc-customer-proof"[^>]*>/);
+  if(!updated.includes(reviewId)||(h.match(new RegExp(reviewId,'g'))||[]).length!==1)throw Error(name+': live review placement verification failed');
+  console.log(name+': live Elfsight reviews embedded in Customer proof.');
+ }
  h=wrapCert(h);
  const foot=find(h,/<footer class="site-footer">/);h=h.replace(foot,footer(name==='index.html'));
  h=h.replace('</head>','<link rel="stylesheet" href="/nocatee-body-layout.css?v=1"></head>');
