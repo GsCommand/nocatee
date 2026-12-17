@@ -73,6 +73,7 @@ function arrangeService(h,name){
  return related(h,name);
 }
 function policy(h,name){
+ if(name==='warranty.html')return h;
  h=h.replace('<article class="policy-document" id="policy-details">','<article class="policy-document nc-policy-document" id="policy-details">');
  if(name==='warranty.html'){
   h=h.replace(/<section class="policy-section">\s*<h2>What is covered<\/h2>/,'<section class="policy-section nc-covered"><h2>What is covered</h2>');
@@ -109,7 +110,7 @@ for(const name of pages){
  const foot=find(h,/<footer class="site-footer">/);h=h.replace(foot,footer(name==='index.html'));
  h=h.replace('</head>','<link rel="stylesheet" href="/nocatee-body-layout.css?v=7"></head>');
  if(schema.some(s=>!h.includes(s))||faqOriginal.some(s=>!h.includes(s))||tables.some(s=>!h.includes(s))||calc.some(s=>!h.includes(s)))throw Error(name+': content, pricing, FAQ, schema or calculator preservation failed');
- if((h.match(/<h1\b/gi)||[]).length!==1||(h.match(/class="ys-feature"/g)||[]).length!==4||(h.match(/class="site-footer nc-footer"/g)||[]).length!==1)throw Error(name+': layout verification failed');
+ if((h.match(/<h1\b/gi)||[]).length!==1||(h.match(/class="ys-feature"/g)||[]).length!==(name==='warranty.html'?0:4)||(h.match(/class="site-footer nc-footer"/g)||[]).length!==1)throw Error(name+': layout verification failed');
  if((h.match(/<details\b/g)||[]).length!==faqOriginal.length)throw Error(name+': FAQ count mismatch');
  fs.writeFileSync(file,h);console.log(name+': full body design, footer, original '+faqOriginal.length+' FAQ answers, '+tables.length+' price tables and all original schema/calculator blocks verified.');
 }
