@@ -41,15 +41,17 @@ for(const [name,cfg] of Object.entries(configs)){
   h=h.replace(oldHero,m=>{const intro=m.match(/<p class="hero-text">([\s\S]*?)<\/p>/i)?.[1].trim()||e(cfg.intro||'Professional paver sealing in Nocatee.');const card=m.match(/<aside class="hero-card">[\s\S]*?<\/aside>/i)?.[0];return hero(cfg,h1,intro,card)+crumb;});
  }else if(name==='paver-sealing-cost-calculator.html'){
   const intro=h.match(/<div class="section-heading hspav-page-intro">[\s\S]*?<\/div>/i)?.[0];if(!intro)throw Error(name+': calculator introduction missing');const p=intro.match(/<p>([\s\S]*?)<\/p>/)?.[1];h=h.replace(intro,'').replace('<div class="hspav-calculator-shell">','<div class="hspav-calculator-shell" id="estimate-calculator">').replace('<main class="hspav-calculator-page">','<main class="hspav-calculator-page">'+hero(cfg,h1,p,null)+crumb);
+ }else if(name==='warranty.html'){
+  h=h.replace('<body class="nocatee-top">','<body class="nocatee-top warranty-document-page">').replace('<article class="policy-document">','<article class="policy-document" id="policy-details">');
  }else{
   const p=h.match(/<p class="policy-intro">([\s\S]*?)<\/p>/)?.[1];if(!p)throw Error(name+': policy introduction missing');h=h.replace(h1,'').replace('<article class="policy-document">','<article class="policy-document" id="policy-details">').replace('<main class="policy-main">','<main class="policy-main">'+hero(cfg,h1,p,null)+crumb);
  }
  h=h.replace(/<link\b(?=[^>]*\brel="preload")(?=[^>]*\bas="image")[^>]*>/gi,'');
  h=h.replace(/<link\b(?=[^>]*\brel=["'](?:shortcut )?icon["'])[^>]*>/gi,'');
  h=h.replace('</head>','<link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png"></head>');
- h=h.replace('</head>',style+'<link rel="preload" as="image" href="'+cfg.photo+'" fetchpriority="high"></head>');
+ h=h.replace('</head>',style+(name==='warranty.html'?'':'<link rel="preload" as="image" href="'+cfg.photo+'" fetchpriority="high">')+'</head>');
  if(snapshot.some(x=>!h.includes(x))||calc.some(x=>!h.includes(x)))throw Error(name+': schema or calculator changed');
- if((h.match(/<h1\b/gi)||[]).length!==1||(h.match(/class="ys-feature"/g)||[]).length!==4||(h.match(/class="ys-header"/g)||[]).length!==1||!fs.existsSync(path.join(dir,cfg.photo.slice(1))))throw Error(name+': layout verification failed');
+ if((h.match(/<h1\b/gi)||[]).length!==1||(h.match(/class="ys-feature"/g)||[]).length!==(name==='warranty.html'?0:4)||(h.match(/class="ys-header"/g)||[]).length!==1||(name!=='warranty.html'&&!fs.existsSync(path.join(dir,cfg.photo.slice(1))))||(name==='warranty.html'&&h.includes('class="ys-hero-bg"')))throw Error(name+': layout verification failed');
  if(h.includes('class="site-header"')||h.includes('class="hero-media"'))throw Error(name+': stale header');
  fs.writeFileSync(file,h);count++;console.log(name+': verified matching Yulee-style navigation, photographic hero, four feature boxes; existing schema and calculator preserved.');
 }
