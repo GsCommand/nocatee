@@ -47,5 +47,12 @@
       "source": "/paver-calculator.js",
       "destination": "/paver-calculator-loader.js"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/nocatee-paver-joint-sand",
+      "destination": "/learning-center/paver-joint-sand-washout-nocatee",
+      "permanent": true
+    }
   ]
 }

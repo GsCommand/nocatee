@@ -1,6 +1,6 @@
 (function () {
   var originalScript = document.createElement('script');
-  originalScript.src = 'https://cdn.jsdelivr.net/gh/GsCommand/nocatee@629be5e76618f4a94ccc3e92f4a82bceb7b2ca90/paver-calculator.js';
+  originalScript.src = '/paver-calculator-core.js';
   originalScript.onload = function () {
     if (window.location.pathname !== '/' && window.location.pathname !== '/index.html') return;
 
