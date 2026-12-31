@@ -17,6 +17,10 @@ module.exports=async function handler(req,res){
  try{
  const response=await fetch(endpoint,{method:'POST',headers,body:'New HydroSeal Quote!\n'+name+' — '+estimate+'\n'+phone+' — '+address,signal:AbortSignal.timeout(10000)});
  if(!response.ok)return res.status(502).json({error:'Notification delivery failed'});
- return res.status(200).json({ok:true});
+ const receipt=await response.json();
+ const topic=new URL(endpoint).pathname.slice(1);
+ if(receipt.event!=='message'||typeof receipt.id!=='string'||receipt.id.length<6||receipt.topic!==topic)return res.status(502).json({error:'Notification receipt not verified'});
+ console.info('Nocatee notification receipt accepted:',receipt.id);
+ return res.status(200).json({ok:true,receipt:receipt.id});
  }catch{return res.status(502).json({error:'Notification delivery failed'});}
 };
